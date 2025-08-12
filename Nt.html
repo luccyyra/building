@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Navigation</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav {
+      background-color: #ccc;
+      padding: 10px;
+      position: fixed;
+      width: 100%;
+      top: 0;
+    }
+
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #000;
+    }
+
+    section {
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-bottom: 1px solid #ddd;
+    }
+
+    #home {
+      background-color: #f8b1c1;
+    }
+
+    #about {
+      background-color: #b1d4f8;
+    }
+
+    #contact {
+      background-color: #b1f8b2;
+    }
+
+    #blog {
+      background-color: #f8deb1;
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#love">love</a>
+    <a href="#contact">Contact</a>
+    <a href="#blog">Blog</a>
+  </nav>
+
+  <section id="home">
+    <h1>Home Section</h1>
+  </section>
+  <section id="love">
+    <h1>About Section</h1>
+  </section>
+  <section id="contact">
+    <h1>Contact Section</h1>
+  </section>
+  <section id="blog">
+    <h1>Blog Section</h1>
+  </section>
+</body>
+</html>
